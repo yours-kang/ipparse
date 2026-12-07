@@ -1,0 +1,86 @@
+# ---- 构建输出 ----
+build/
+build-*/
+cmake-build-*/
+out/
+dist/
+bin/
+obj/
+
+# ---- CMake 生成 ----
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+Makefile
+*.ninja
+.ninja_deps
+.ninja_log
+
+# ---- Qt 生成 ----
+CMakeLists.txt.user
+CMakeLists.txt.user.*
+*.pro.user
+*.pro.user.*
+.qmake.stash
+.qmake.cache
+moc_*.cpp
+moc_*.h
+moc_predefs.h
+qrc_*.cpp
+ui_*.h
+object_script.*
+*_plugin_import.cpp
+.qtc_clangd/
+*.qm
+
+# ---- 编译中间与可执行 ----
+*.o
+*.obj
+*.lo
+*.s
+*.ilk
+*.pdb
+*.idb
+*.exp
+*.lib
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.app/
+*.out
+
+# ---- 运行输出 ----
+ipparse.log
+*.log
+
+# ---- IDE / 编辑器 ----
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.autosave
+*.swp
+*~
+
+# ---- 系统 ----
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# ---- 课程报告与文档，不入库 ----
+*.docx
+*.doc
+~$*.docx
